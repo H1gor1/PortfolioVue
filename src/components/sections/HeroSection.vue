@@ -2,6 +2,7 @@
 // Abertura: nome em display, cargo e resumo. As linhas do nome
 // sobem de uma fenda na carga (única entrada animada do hero).
 import { computed } from 'vue'
+import PenguinWalker from '@/components/ui/PenguinWalker.vue'
 
 const props = defineProps({
   pessoa: { type: Object, required: true },
@@ -30,6 +31,7 @@ const linhas = computed(() => props.pessoa.nome.split(' '))
     </div>
 
     <div class="hero__base">
+      <PenguinWalker class="hero__pinguim" />
       <p class="hero__cargo">{{ pessoa.cargo }}</p>
       <p class="hero__resumo">{{ pessoa.resumo }}</p>
       <p class="hero__dica">
@@ -97,6 +99,7 @@ const linhas = computed(() => props.pessoa.nome.split(' '))
 }
 
 .hero__base {
+  position: relative;
   display: grid;
   grid-template-columns: minmax(0, 4fr) minmax(0, 7fr) minmax(0, 3fr);
   gap: var(--s-6);
@@ -108,6 +111,13 @@ const linhas = computed(() => props.pessoa.nome.split(' '))
 }
 @keyframes aparecer {
   from { opacity: 0; transform: translateY(12px); }
+}
+/* pista do pinguim: colada em cima da linha (borda) da base */
+.hero__base > .hero__pinguim {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: -1px;
 }
 .hero__cargo {
   font-weight: 500;
