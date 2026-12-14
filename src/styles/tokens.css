@@ -1,0 +1,60 @@
+/* Tokens. A cor do texto não é fixa: sai da luminância do céu
+   (data-fg="light" | "dark" no <html>, definido pelo SkyCanvas). */
+:root {
+  --fonte: 'Manrope', 'Segoe UI', system-ui, sans-serif;
+
+  /* tipo — razão ~1.333 a partir de 17px; display com clamp */
+  --t-meta: 0.75rem; /* 12px: rótulos de metadado */
+  --t-0: 1.0625rem; /* 17px: corpo */
+  --t-1: 1.375rem; /* 22px */
+  --t-2: clamp(1.75rem, 1.2rem + 1.8vw, 2.5rem); /* título de projeto */
+  --t-3: clamp(2.75rem, 1.5rem + 5vw, 5.5rem); /* título de seção */
+  --t-4: clamp(4.5rem, 1rem + 13vw, 11rem); /* nome no hero */
+
+  /* espaço — base 4px */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 24px;
+  --s-6: 32px;
+  --s-7: 48px;
+  --s-8: 72px;
+  --s-9: 112px;
+  --s-10: 176px;
+
+  --margem: clamp(20px, 5vw, 84px);
+  --largura: 1320px;
+  --medida: 34em;
+
+  --r-1: 8px;
+  --r-2: 14px;
+
+  --d-1: 160ms;
+  --d-2: 320ms;
+  --d-3: 700ms;
+  --curva: cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+:root,
+[data-fg='light'] {
+  --fg: #f6f2ea;
+  --fg-2: rgb(246 242 234 / 0.72);
+  --fg-3: rgb(246 242 234 / 0.55);
+  --linha: rgb(246 242 234 / 0.16);
+  --linha-forte: rgb(246 242 234 / 0.34);
+  --vidro: rgb(255 255 255 / 0.06);
+  --vidro-forte: rgb(255 255 255 / 0.12);
+  --sombra-texto: 0 1px 24px rgb(4 6 15 / 0.25);
+}
+
+[data-fg='dark'] {
+  --fg: #0d1122;
+  --fg-2: rgb(13 17 34 / 0.74);
+  --fg-3: rgb(13 17 34 / 0.58);
+  --linha: rgb(13 17 34 / 0.16);
+  --linha-forte: rgb(13 17 34 / 0.34);
+  --vidro: rgb(255 255 255 / 0.28);
+  --vidro-forte: rgb(255 255 255 / 0.42);
+  --sombra-texto: none;
+}
