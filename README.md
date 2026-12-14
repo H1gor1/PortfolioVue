@@ -41,7 +41,6 @@ src/
              AboutSection, ExperienceSection, ContactSection
 ```
 
-`artifact-original/` guarda a versão HTML/JS original do céu.
 
 ## Decisões de design
 
