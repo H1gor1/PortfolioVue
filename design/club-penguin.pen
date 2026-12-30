@@ -1,0 +1,913 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Page 1",
+      "children": [
+        {
+          "type": "frame",
+          "id": "zQKAW",
+          "x": 0,
+          "y": 0,
+          "name": "Clube Desktop",
+          "width": 1440,
+          "fill": "$neve",
+          "layout": "vertical",
+          "clip": true,
+          "children": [
+            {
+              "type": "frame",
+              "id": "p1WTH6",
+              "name": "Topo",
+              "width": "fill_container",
+              "height": 112,
+              "stroke": "$azul-escuro",
+              "strokeWidth": {
+                "bottom": 6
+              },
+              "strokeAlignment": "inner",
+              "fill": {
+                "type": "gradient",
+                "gradientType": "linear",
+                "enabled": true,
+                "rotation": 180,
+                "size": {
+                  "height": 1
+                },
+                "colors": [
+                  {
+                    "color": "#1580DA",
+                    "position": 0
+                  },
+                  {
+                    "color": "#0A56A6",
+                    "position": 1
+                  }
+                ]
+              },
+              "layout": "none",
+              "children": [
+                {
+                  "type": "rectangle",
+                  "id": "WY8Ws",
+                  "x": 60,
+                  "y": 12,
+                  "name": "Logo (texto no site)",
+                  "opacity": 0,
+                  "width": 140,
+                  "height": 82,
+                  "fill": "#00000000"
+                },
+                {
+                  "type": "frame",
+                  "id": "M9fqo4",
+                  "x": 440,
+                  "y": 16,
+                  "name": "Navegação",
+                  "width": 560,
+                  "gap": 36,
+                  "justifyContent": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Ej7PJ",
+                      "name": "Início Link",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$corpo",
+                      "fontSize": 19,
+                      "fontWeight": "800",
+                      "content": "Início"
+                    },
+                    {
+                      "type": "text",
+                      "id": "SUsB7",
+                      "name": "Projetos Link",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$corpo",
+                      "fontSize": 19,
+                      "fontWeight": "800",
+                      "content": "Projetos"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jor1d",
+                      "name": "Jornal Link",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$corpo",
+                      "fontSize": 19,
+                      "fontWeight": "800",
+                      "content": "Jornal"
+                    },
+                    {
+                      "type": "text",
+                      "id": "MuIcu",
+                      "name": "Selos Link",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$corpo",
+                      "fontSize": 19,
+                      "fontWeight": "800",
+                      "content": "Selos"
+                    },
+                    {
+                      "type": "text",
+                      "id": "ybjKu",
+                      "name": "Contato Link",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$corpo",
+                      "fontSize": 19,
+                      "fontWeight": "800",
+                      "content": "Contato"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "V4rnDE",
+                  "x": 400,
+                  "y": 58,
+                  "name": "Aba de notícias",
+                  "width": 640,
+                  "height": 54,
+                  "fill": "$azul-escuro",
+                  "cornerRadius": [
+                    28,
+                    28,
+                    0,
+                    0
+                  ],
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "D9L3OS",
+                      "name": "Notícia",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$corpo",
+                      "fontSize": 14,
+                      "fontWeight": "800",
+                      "content": "PROJETO EM DESTAQUE: ETHOS READER"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "a8BJW",
+                  "x": 1180,
+                  "y": 30,
+                  "name": "Botão conversar",
+                  "width": 200,
+                  "height": 54,
+                  "stroke": "#5CC4FF",
+                  "strokeWidth": 3,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 180,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#1C6FC4",
+                        "position": 0
+                      },
+                      {
+                        "color": "#0A3F7F",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 12,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "rectangle",
+                      "id": "XGF0t",
+                      "name": "Rótulo conversar",
+                      "width": 164,
+                      "height": 22,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/cta.png",
+                        "mode": "contain"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "x5Jxh",
+              "name": "Cena do iceberg",
+              "width": "fill_container",
+              "height": 800,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "assets/cenario.webp",
+                "mode": "cover"
+              },
+              "layout": "none",
+              "clip": true,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "H8TWTU",
+                  "x": 60,
+                  "y": 56,
+                  "name": "Apresentação",
+                  "width": 520,
+                  "layout": "vertical",
+                  "gap": 10,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "k1d1p",
+                      "name": "Nome",
+                      "effect": {
+                        "type": "shadow",
+                        "shadowType": "outer",
+                        "color": "#063A73",
+                        "offset": {
+                          "x": 0,
+                          "y": 4
+                        }
+                      },
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$manchete",
+                      "fontSize": 84,
+                      "fontWeight": "normal",
+                      "content": "Higor Lino"
+                    },
+                    {
+                      "type": "text",
+                      "id": "i3RiP",
+                      "name": "Cargo",
+                      "fill": "$amarelo",
+                      "fontFamily": "$manchete",
+                      "fontSize": 28,
+                      "fontWeight": "normal",
+                      "content": "Desenvolvedor full stack"
+                    },
+                    {
+                      "type": "text",
+                      "id": "q1MPPp",
+                      "name": "Resumo",
+                      "width": 470,
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$corpo",
+                      "fontSize": 18,
+                      "fontWeight": "700",
+                      "lineHeight": 1.45,
+                      "content": "Construo sistemas web de ponta a ponta: APIs em Spring Boot e Laravel, interfaces em Angular, dados em PostgreSQL e deploy em Docker.",
+                      "textGrowth": "fixed-width"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "eAvD9",
+                  "x": 1080,
+                  "y": 48,
+                  "name": "Cartão do jogador",
+                  "width": 270,
+                  "stroke": "$contorno",
+                  "strokeWidth": 4,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 180,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#4CC0F2",
+                        "position": 0
+                      },
+                      {
+                        "color": "#1580DA",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 22,
+                  "layout": "vertical",
+                  "gap": 12,
+                  "padding": 16,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "T1sAUG",
+                      "name": "Nome no cartão",
+                      "fill": "#FFFFFF",
+                      "fontFamily": "$manchete",
+                      "fontSize": 22,
+                      "fontWeight": "normal",
+                      "content": "Higor Lino"
+                    },
+                    {
+                      "type": "rectangle",
+                      "id": "Vcvif",
+                      "name": "Foto",
+                      "width": 206,
+                      "height": 206,
+                      "stroke": "#FFFFFF",
+                      "strokeWidth": 5,
+                      "fill": {
+                        "type": "image",
+                        "enabled": true,
+                        "url": "images/foto.png",
+                        "mode": "cover"
+                      },
+                      "cornerRadius": 12
+                    },
+                    {
+                      "type": "frame",
+                      "id": "q4jIsi",
+                      "name": "Cores do pinguim",
+                      "gap": 8,
+                      "children": [
+                        {
+                          "type": "ellipse",
+                          "id": "zy10E",
+                          "name": "Cor #2C47A8",
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "#FFFFFF",
+                          "strokeWidth": 3,
+                          "fill": "#2C47A8"
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "dyw7c",
+                          "name": "Cor #C8262C",
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "#FFFFFF",
+                          "strokeWidth": 3,
+                          "fill": "#C8262C"
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "ti6eo",
+                          "name": "Cor #1F8A3B",
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "#FFFFFF",
+                          "strokeWidth": 3,
+                          "fill": "#1F8A3B"
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "lBWSD",
+                          "name": "Cor #6B3FA0",
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "#FFFFFF",
+                          "strokeWidth": 3,
+                          "fill": "#6B3FA0"
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "W9mjQ",
+                          "name": "Cor #333333",
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "#FFFFFF",
+                          "strokeWidth": 3,
+                          "fill": "#333333"
+                        },
+                        {
+                          "type": "ellipse",
+                          "id": "S5PRhS",
+                          "name": "Cor #E0579A",
+                          "width": 26,
+                          "height": 26,
+                          "stroke": "#FFFFFF",
+                          "strokeWidth": 3,
+                          "fill": "#E0579A"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "AnGRt",
+                  "x": 216,
+                  "y": 462,
+                  "name": "Balão de fala",
+                  "stroke": "$contorno",
+                  "strokeWidth": 3,
+                  "fill": "#FFFFFF",
+                  "cornerRadius": 16,
+                  "padding": [
+                    9,
+                    16
+                  ],
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iIGjt",
+                      "name": "Fala",
+                      "fill": "$tinta",
+                      "fontFamily": "$corpo",
+                      "fontSize": 15,
+                      "fontWeight": "800",
+                      "content": "Clica na neve que eu vou!"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "ZEJTg",
+                  "x": 390,
+                  "y": 722,
+                  "name": "Barra de ações",
+                  "width": 660,
+                  "height": 62,
+                  "stroke": "$contorno",
+                  "strokeWidth": 4,
+                  "fill": {
+                    "type": "gradient",
+                    "gradientType": "linear",
+                    "enabled": true,
+                    "rotation": 180,
+                    "size": {
+                      "height": 1
+                    },
+                    "colors": [
+                      {
+                        "color": "#4CC0F2",
+                        "position": 0
+                      },
+                      {
+                        "color": "#1277CF",
+                        "position": 1
+                      }
+                    ]
+                  },
+                  "cornerRadius": 18,
+                  "gap": 10,
+                  "padding": [
+                    0,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "y0KQw",
+                      "name": "Botão smile",
+                      "width": 44,
+                      "height": 42,
+                      "stroke": "$azul-escuro",
+                      "strokeWidth": 2,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#FFFFFF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#C9E8FA",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 11,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "G1feMk",
+                          "name": "Ícone smile",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "smile",
+                          "fill": "$azul"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "IEKAI",
+                      "name": "Botão hand",
+                      "width": 44,
+                      "height": 42,
+                      "stroke": "$azul-escuro",
+                      "strokeWidth": 2,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#FFFFFF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#C9E8FA",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 11,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "B3HL5y",
+                          "name": "Ícone hand",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "hand",
+                          "fill": "$azul"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MAkoA",
+                      "name": "Botão music",
+                      "width": 44,
+                      "height": 42,
+                      "stroke": "$azul-escuro",
+                      "strokeWidth": 2,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#FFFFFF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#C9E8FA",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 11,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "r1y1uD",
+                          "name": "Ícone music",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "music",
+                          "fill": "$azul"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "g5ojWk",
+                      "name": "Botão armchair",
+                      "width": 44,
+                      "height": 42,
+                      "stroke": "$azul-escuro",
+                      "strokeWidth": 2,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#FFFFFF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#C9E8FA",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 11,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "KWXyc",
+                          "name": "Ícone armchair",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "armchair",
+                          "fill": "$azul"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "iFL5X",
+                      "name": "Botão snowflake",
+                      "width": 44,
+                      "height": 42,
+                      "stroke": "$azul-escuro",
+                      "strokeWidth": 2,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 180,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#FFFFFF",
+                            "position": 0
+                          },
+                          {
+                            "color": "#C9E8FA",
+                            "position": 1
+                          }
+                        ]
+                      },
+                      "cornerRadius": 11,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "icon",
+                          "id": "y1iTp",
+                          "name": "Ícone snowflake",
+                          "width": 24,
+                          "height": 24,
+                          "library": "lucide",
+                          "icon": "snowflake",
+                          "fill": "$azul"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "MCxhU",
+                      "name": "Campo de fala",
+                      "width": "fill_container",
+                      "height": 42,
+                      "stroke": "$azul-escuro",
+                      "strokeWidth": 2,
+                      "fill": "#FFFFFF",
+                      "cornerRadius": 11,
+                      "padding": [
+                        0,
+                        14
+                      ],
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "fF9C7",
+                          "name": "Dica do campo",
+                          "fill": "#54708C",
+                          "fontFamily": "$corpo",
+                          "fontSize": 15,
+                          "fontWeight": "700",
+                          "content": "Diga alguma coisa..."
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "rectangle",
+                  "id": "kUN5Q",
+                  "x": 418.4666666666667,
+                  "y": 454,
+                  "name": "Pinguim azul",
+                  "width": 113.06666666666666,
+                  "height": 106,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/pinguim/azul/parado.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "F9EHv",
+                  "x": 531.3333333333334,
+                  "y": 514,
+                  "name": "Pinguim vermelho",
+                  "width": 117.33333333333333,
+                  "height": 110,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/pinguim/vermelho/parado.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "LJjYg",
+                  "x": 649.4666666666667,
+                  "y": 478,
+                  "name": "Pinguim verde",
+                  "width": 113.06666666666666,
+                  "height": 106,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/pinguim/verde/acenar.webp",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "ehDVV",
+                  "x": 762.3333333333334,
+                  "y": 522,
+                  "name": "Pinguim roxo",
+                  "width": 117.33333333333333,
+                  "height": 110,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/pinguim/roxo/parado.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "wmduC",
+                  "x": 879.4666666666667,
+                  "y": 470,
+                  "name": "Pinguim preto",
+                  "width": 113.06666666666666,
+                  "height": 106,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/pinguim/preto/parado.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "Ug5Vf",
+                  "x": 992.3333333333334,
+                  "y": 514,
+                  "name": "Pinguim rosa",
+                  "width": 117.33333333333333,
+                  "height": 110,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/pinguim/rosa/dancar.webp",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "c8mDq5",
+                  "x": 347,
+                  "y": 578,
+                  "name": "Puffle laranja",
+                  "width": 54,
+                  "height": 53,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/puffle-laranja.png",
+                    "mode": "contain"
+                  }
+                },
+                {
+                  "type": "rectangle",
+                  "id": "mhxLq",
+                  "x": 1129,
+                  "y": 546,
+                  "name": "Puffle roxo",
+                  "width": 46,
+                  "height": 41,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "assets/puffle-roxo.png",
+                    "mode": "contain"
+                  }
+                }
+              ]
+            },
+            {
+              "type": "rectangle",
+              "id": "sBPmN",
+              "x": 1296,
+              "y": 776,
+              "name": "Pinguim do canto (botão do modo)",
+              "layoutPosition": "absolute",
+              "width": 128,
+              "height": 120,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "#00123259",
+                "offset": {
+                  "x": 0,
+                  "y": 4
+                },
+                "blur": 8
+              },
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "assets/pinguim/azul/parado.png",
+                "mode": "contain"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variables": {
+    "azul": {
+      "type": "color",
+      "value": "#0B63B8"
+    },
+    "azul-escuro": {
+      "type": "color",
+      "value": "#063A73"
+    },
+    "azul-claro": {
+      "type": "color",
+      "value": "#36A9E8"
+    },
+    "contorno": {
+      "type": "color",
+      "value": "#0B2340"
+    },
+    "amarelo": {
+      "type": "color",
+      "value": "#FFC51F"
+    },
+    "amarelo-sombra": {
+      "type": "color",
+      "value": "#B87400"
+    },
+    "papel": {
+      "type": "color",
+      "value": "#FBF7C6"
+    },
+    "neve": {
+      "type": "color",
+      "value": "#EAF6FE"
+    },
+    "tinta": {
+      "type": "color",
+      "value": "#17324F"
+    },
+    "corpo": {
+      "type": "string",
+      "value": "Nunito"
+    },
+    "manchete": {
+      "type": "string",
+      "value": "Lilita One"
+    }
+  },
+  "fileToken": "c282f8d4-6a19-4095-bfd1-ec6283716d14"
+}
