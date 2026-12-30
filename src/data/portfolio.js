@@ -19,7 +19,8 @@ export default {
   projetos: [
     {
       titulo: 'Ethos Reader',
-      descricao: 'Leitor ',
+      descricao:
+        'Leitor de EPUB e PDF sem anúncios para Android e web. Sincroniza os livros que você escolher e retoma a leitura na frase exata, até no navegador do Kindle.',
       tags: ['Kotlin Multiplatform', 'React', 'Hono + Cloudflare Workers'],
       imagem: '/projetos/ethos.webp',
       ano: '2026',
