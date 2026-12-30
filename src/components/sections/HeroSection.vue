@@ -3,21 +3,29 @@
 // sobem de uma fenda na carga (única entrada animada do hero).
 import { computed } from 'vue'
 import PenguinWalker from '@/components/ui/PenguinWalker.vue'
+import CenaClube from '@/components/clube/CenaClube.vue'
+import CartaoJogador from '@/components/clube/CartaoJogador.vue'
+import { useClube } from '@/composables/useClube.js'
 
 const props = defineProps({
   pessoa: { type: Object, required: true },
 })
 
+const { ativo } = useClube()
 const linhas = computed(() => props.pessoa.nome.split(' '))
 </script>
 
 <template>
-  <section id="inicio" class="hero casca" aria-labelledby="hero-nome">
+  <section id="inicio" class="hero casca" :class="{ 'hero--clube': ativo }" aria-labelledby="hero-nome">
+    <CenaClube v-if="ativo" class="hero__cena" />
     <div class="hero__topo">
       <h1 id="hero-nome" class="hero__nome" :aria-label="pessoa.nome">
-        <span v-for="(l, i) in linhas" :key="l" class="hero__fenda" aria-hidden="true">
-          <span class="hero__linha" :style="{ '--i': i }">{{ l }}<template v-if="i === linhas.length - 1">.</template></span>
-        </span>
+        <img v-if="ativo" class="marca-clube" src="../../../design/images/logo.png" :alt="pessoa.nome" width="737" height="278" />
+        <template v-else>
+          <span v-for="(l, i) in linhas" :key="l" class="hero__fenda" aria-hidden="true">
+            <span class="hero__linha" :style="{ '--i': i }">{{ l }}<template v-if="i === linhas.length - 1">.</template></span>
+          </span>
+        </template>
       </h1>
       <img
         v-if="pessoa.foto"
@@ -38,6 +46,8 @@ const linhas = computed(() => props.pessoa.nome.split(' '))
         O céu atrás do texto é o de agora. Conforme você desce, o dia passa.
       </p>
     </div>
+
+    <CartaoJogador v-if="ativo" class="hero__cartao" :nome="pessoa.nome" :foto="pessoa.foto" />
   </section>
 </template>
 

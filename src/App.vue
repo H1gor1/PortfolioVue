@@ -8,6 +8,8 @@ import ProjectsSection from '@/components/sections/ProjectsSection.vue'
 import AboutSection from '@/components/sections/AboutSection.vue'
 import ExperienceSection from '@/components/sections/ExperienceSection.vue'
 import ContactSection from '@/components/sections/ContactSection.vue'
+import PinguimClube from '@/components/clube/PinguimClube.vue'
+import CarregandoClube from '@/components/clube/CarregandoClube.vue'
 import { usePortfolio } from '@/composables/usePortfolio.js'
 
 const { dados } = usePortfolio()
@@ -16,7 +18,7 @@ const { dados } = usePortfolio()
 <template>
   <SkyCanvas />
   <template v-if="dados">
-    <SiteHeader :nome="dados.pessoa.nome" />
+    <SiteHeader :nome="dados.pessoa.nome" :destaque="dados.projetos[0]" />
     <main>
       <HeroSection :pessoa="dados.pessoa" />
       <ProjectsSection :projetos="dados.projetos" />
@@ -27,4 +29,6 @@ const { dados } = usePortfolio()
     <SiteFooter :nome="dados.pessoa.nome" />
   </template>
   <SkyDial />
+  <PinguimClube />
+  <CarregandoClube />
 </template>

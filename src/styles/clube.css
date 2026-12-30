@@ -1,0 +1,502 @@
+/* ============================================================
+   Modo Clube — tema retrô do Club Penguin.
+   Tudo aqui só vale quando <html> tem a classe `clube-ativo`
+   (ligada pelo pinguim do canto, ver useClube.js). As cores e
+   fontes vêm do clube: Bumbastika (logo) e A.C.M.E. Secret Agent
+   (interface), com a paleta azul/amarelo/contorno do jogo.
+   ============================================================ */
+
+@font-face {
+  font-family: 'Bumbastika';
+  src: url('/fontes/bumbastika.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'A.C.M.E. Secret Agent';
+  src: url('/fontes/secret-agent.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --fonte-display: 'Bumbastika', 'A.C.M.E. Secret Agent', sans-serif;
+}
+
+html.clube-ativo {
+  --s-3: 16px;
+  --margem: 32px;
+  --t-meta: 0.875rem;
+  --t-0: 1rem;
+  --t-2: clamp(1.5rem, 3vw, 2rem);
+  --espaco-cartao: 32px;
+  --cp-azul: #0b63b8;
+  --cp-azul-escuro: #063a73;
+  --cp-azul-claro: #36a9e8;
+  --cp-contorno: #0b2340;
+  --cp-amarelo: #ffda54;
+  --cp-amarelo-sombra: #b87400;
+  --cp-papel: #fbf7c6;
+  --cp-neve: #eaf6fe;
+  --cp-tinta: #17324f;
+
+  --fonte-ui: 'A.C.M.E. Secret Agent', 'Manrope', sans-serif;
+
+  /* tokens que os componentes já usam */
+  --fg: #ffffff;
+  --fg-2: rgb(255 255 255 / 0.88);
+  --fg-3: rgb(255 255 255 / 0.72);
+  --linha: rgb(11 35 64 / 0.35);
+  --linha-forte: #0b2340;
+  --vidro: rgb(255 255 255 / 0.14);
+  --vidro-forte: rgb(255 255 255 / 0.24);
+  --sombra-texto: 0 2px 0 #063a73;
+  --r-1: 12px;
+  --r-2: 16px;
+}
+
+html.clube-ativo body {
+  background:
+    radial-gradient(ellipse at 70% 35%, #0969ad, #034781 80%) fixed;
+  color: #fff;
+}
+
+html.clube-ativo ::selection {
+  background: var(--cp-amarelo);
+  color: var(--cp-contorno);
+}
+html.clube-ativo :focus-visible {
+  outline: 3px solid var(--cp-amarelo);
+  outline-offset: 2px;
+}
+
+/* o céu animado e o dial dão lugar ao cenário do clube */
+html.clube-ativo .ceu,
+html.clube-ativo .dial {
+  display: none;
+}
+
+/* ---------------- topo ---------------- */
+html.clube-ativo .topo {
+  background: linear-gradient(180deg, #1580da, #0a56a6);
+  border-bottom: 3px solid var(--cp-contorno);
+  box-shadow: 0 4px 0 rgb(6 58 115 / 0.35);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transition: none;
+}
+html.clube-ativo .topo--rolou {
+  background: linear-gradient(180deg, #1580da, #0a56a6);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+html.clube-ativo .topo__barra {
+  height: 72px;
+  gap: var(--s-4);
+}
+html.clube-ativo .marca-clube {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 -1px 0 #0b2340) drop-shadow(0 2px 0 #0b2340);
+}
+html.clube-ativo .topo__marca {
+  width: 144px;
+  flex-shrink: 0;
+}
+html.clube-ativo nav {
+  font-family: var(--fonte-ui);
+  font-weight: 700;
+  font-size: 1rem;
+  gap: var(--s-5);
+}
+html.clube-ativo nav a {
+  color: #fff;
+  text-shadow: 0 1px 0 var(--cp-azul-escuro);
+  transition: color 120ms ease;
+}
+html.clube-ativo nav a:hover {
+  color: var(--cp-amarelo);
+}
+html.clube-ativo .topo__cta {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 16px;
+  border-radius: 12px;
+  border: 3px solid var(--cp-azul-escuro);
+  background: linear-gradient(180deg, #1c6fc4, #0a3f7f);
+  box-shadow: 0 3px 0 rgb(6 58 115 / 0.6), inset 0 0 0 2px #5cc4ff;
+  color: #fff;
+  font-family: var(--fonte-ui);
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1;
+  text-transform: uppercase;
+  text-shadow: 0 1px 0 var(--cp-azul-escuro);
+  white-space: nowrap;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+html.clube-ativo .topo__cta:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+}
+html.clube-ativo .topo__noticia {
+  display: flex;
+  justify-content: center;
+  padding: 0 var(--margem) 8px;
+  font-family: var(--fonte-ui);
+  font-size: 0.875rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.3;
+}
+html.clube-ativo .topo__noticia a {
+  padding: 8px 16px;
+  border-radius: 0 0 10px 10px;
+  background: var(--cp-azul-escuro);
+  border: 2px solid var(--cp-contorno);
+  border-top: 0;
+  color: #fff;
+  box-shadow: 0 3px 0 rgb(6 58 115 / 0.5);
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+html.clube-ativo .topo__noticia a:hover {
+  color: var(--cp-amarelo);
+}
+
+/* ---------------- hero / cena ---------------- */
+html.clube-ativo .hero {
+  min-height: 100svh;
+  grid-template-columns: minmax(344px, 4fr) minmax(0, 6fr);
+  grid-template-rows: 1fr auto 1fr;
+  align-content: center;
+  column-gap: 40px;
+  row-gap: 24px;
+  padding-block: 160px 128px;
+}
+html.clube-ativo .hero__topo { align-self: end; }
+html.clube-ativo .hero__cartao { align-self: start; }
+html.clube-ativo .hero__cena {
+  grid-area: 1 / 2 / 4;
+  align-self: center;
+}
+html.clube-ativo .hero__foto {
+  display: none;
+}
+html.clube-ativo .hero__nome {
+  width: min(100%, 368px);
+}
+html.clube-ativo .hero__nome .marca-clube {
+  filter: drop-shadow(0 -3px 0 #0b2340) drop-shadow(0 4px 0 #0b2340) drop-shadow(0 5px 0 #032e6080);
+}
+html.clube-ativo .hero__base {
+  display: block;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 0;
+  max-width: 34em;
+  animation: none;
+}
+html.clube-ativo .hero__pinguim,
+html.clube-ativo .hero__dica {
+  display: none;
+}
+html.clube-ativo .hero__cargo {
+  font-family: var(--fonte-ui);
+  font-weight: 700;
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  line-height: 1.15;
+  color: var(--cp-amarelo);
+  text-shadow: 0 2px 0 var(--cp-azul-escuro);
+}
+html.clube-ativo .hero__resumo {
+  margin-top: var(--s-3);
+  max-width: 36em;
+  font-family: var(--fonte);
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #fff;
+  text-shadow: 0 1px 2px rgb(6 58 115 / 0.75);
+}
+@media (max-width: 880px) {
+  html.clube-ativo .hero {
+    min-height: auto;
+    grid-template-columns: 100%;
+    grid-template-rows: auto;
+    max-width: 680px;
+    padding-block: 152px 64px;
+  }
+  html.clube-ativo .hero__cena { grid-area: 4 / 1; }
+  html.clube-ativo .hero__nome { width: min(80%, 304px); }
+  html.clube-ativo .hero__resumo { font-size: 1rem; }
+}
+@media (max-width: 720px) {
+  html.clube-ativo { --margem: 16px; --espaco-cartao: 16px; }
+  html.clube-ativo .topo__barra { height: 56px; }
+  html.clube-ativo .topo__cta { display: none; }
+  html.clube-ativo .topo__marca { width: min(24vw, 104px); }
+  html.clube-ativo nav { font: 800 0.875rem var(--fonte); gap: 16px; }
+  html.clube-ativo .topo__noticia { font: 700 0.875rem var(--fonte); letter-spacing: 0; text-transform: none; }
+  html.clube-ativo .hero { padding-top: 136px; gap: 24px; }
+  html.clube-ativo .cabeca { flex-wrap: wrap; gap: 8px; }
+}
+
+/* ---------------- títulos de seção ---------------- */
+html.clube-ativo .secao {
+  position: relative;
+}
+html.clube-ativo .cabeca {
+  border-bottom: 3px dashed rgb(11 35 64 / 0.45);
+  padding-bottom: var(--s-3);
+}
+html.clube-ativo .cabeca__titulo {
+  font-family: var(--fonte-display);
+  font-weight: 400;
+  font-size: clamp(1.375rem, 6.8vw, 3rem);
+  line-height: 1.16;
+  letter-spacing: 0.01em;
+  color: #fff;
+  -webkit-text-stroke: 0.03em var(--cp-azul-escuro);
+  paint-order: stroke fill;
+  text-shadow: 0 4px 0 var(--cp-azul-escuro), 0 7px 0 rgb(6 58 115 / 0.3);
+  text-transform: uppercase;
+}
+html.clube-ativo .cabeca__meta {
+  font-family: var(--fonte-ui);
+  color: var(--cp-amarelo);
+  text-shadow: 0 1px 0 var(--cp-azul-escuro);
+  letter-spacing: 0.06em;
+}
+html.clube-ativo .meta {
+  font-family: var(--fonte-ui);
+  letter-spacing: 0.05em;
+}
+
+/* ---------------- projetos: cartões de papel ---------------- */
+html.clube-ativo .projeto {
+  padding: var(--espaco-cartao);
+  gap: var(--s-6);
+  margin-bottom: var(--s-6);
+  border: 3px solid var(--cp-contorno);
+  border-radius: 18px;
+  background: var(--cp-neve);
+  box-shadow: 0 6px 0 rgb(6 58 115 / 0.55);
+  color: var(--cp-tinta);
+}
+html.clube-ativo .projeto:first-child {
+  border-top: 3px solid var(--cp-contorno);
+  padding-top: var(--espaco-cartao);
+}
+html.clube-ativo .projeto__linha-meta {
+  color: #3f5c7a;
+}
+html.clube-ativo .projeto .meta {
+  color: #3f5c7a;
+  text-shadow: none;
+}
+html.clube-ativo .projeto__titulo {
+  font-family: var(--fonte-ui);
+  font-weight: 700;
+  font-size: var(--t-2);
+  line-height: 1;
+  letter-spacing: 0;
+  color: var(--cp-azul-escuro);
+  text-shadow: none;
+}
+html.clube-ativo .projeto__descricao {
+  color: var(--cp-tinta);
+}
+html.clube-ativo .projeto__midia {
+  border: 3px solid var(--cp-contorno);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 4px 0 rgb(6 58 115 / 0.3);
+}
+html.clube-ativo .tags li {
+  padding: 4px 8px;
+  border: 2px solid var(--cp-contorno);
+  background: var(--cp-amarelo);
+  color: var(--cp-contorno);
+  font-family: var(--fonte-ui);
+  font-size: 0.875rem;
+  line-height: 1.5;
+  box-shadow: 0 2px 0 rgb(6 58 115 / 0.35);
+}
+html.clube-ativo .projeto .botao {
+  min-height: 48px;
+  padding: 0 16px;
+  border: 3px solid var(--cp-azul-escuro);
+  border-radius: 12px;
+  background: linear-gradient(180deg, #1c6fc4, #0a3f7f);
+  box-shadow: 0 4px 0 rgb(6 58 115 / 0.45), inset 0 0 0 2px #5cc4ff;
+  color: #fff;
+  font-family: var(--fonte-ui);
+  font-weight: 700;
+  line-height: 1;
+  text-shadow: 0 1px 0 var(--cp-azul-escuro);
+  transition: transform 120ms ease, filter 120ms ease;
+}
+html.clube-ativo a.botao:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.08);
+  border-color: var(--cp-azul-escuro);
+  background: linear-gradient(180deg, #1c6fc4, #0a3f7f);
+}
+html.clube-ativo .projeto .botao--vazio {
+  border-style: dashed;
+  background: #fff;
+  box-shadow: none;
+  color: #3f5c7a;
+  text-shadow: none;
+}
+html.clube-ativo .projeto__codigo {
+  color: var(--cp-azul);
+  border-bottom-color: var(--cp-azul);
+  font-family: var(--fonte-ui);
+}
+html.clube-ativo .projeto__codigo:hover {
+  color: var(--cp-azul-escuro);
+  border-color: var(--cp-azul-escuro);
+}
+
+/* ---------------- sobre e trajetória ---------------- */
+html.clube-ativo .texto {
+  font-family: var(--fonte);
+  font-weight: 500;
+  font-size: clamp(1.05rem, 0.95rem + 0.5vw, 1.3rem);
+  line-height: 1.55;
+  color: #fff;
+  text-shadow: 0 1px 2px rgb(6 58 115 / 0.6);
+}
+html.clube-ativo .texto p + p {
+  color: var(--cp-neve);
+}
+html.clube-ativo .stack__linha {
+  border-top: 2px dashed rgb(11 35 64 / 0.35);
+  padding-block: var(--s-3);
+}
+html.clube-ativo .stack__linha dt {
+  color: var(--cp-amarelo);
+  text-shadow: 0 1px 0 var(--cp-azul-escuro);
+}
+html.clube-ativo .stack__linha dd {
+  font-family: var(--fonte);
+  font-weight: 500;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #fff;
+  text-shadow: 0 1px 2px rgb(6 58 115 / 0.55);
+}
+html.clube-ativo .titulo {
+  font-family: var(--fonte-ui);
+  font-weight: 700;
+  font-size: clamp(1.3rem, 1rem + 1vw, 1.75rem);
+  letter-spacing: 0;
+  color: var(--cp-amarelo);
+  text-shadow: 0 2px 0 var(--cp-azul-escuro);
+}
+html.clube-ativo .linha {
+  border-top: 2px dashed rgb(11 35 64 / 0.35);
+}
+html.clube-ativo .linha:last-child {
+  border-bottom: 2px dashed rgb(11 35 64 / 0.35);
+}
+html.clube-ativo .linha__empresa {
+  font-family: var(--fonte-ui);
+  font-weight: 700;
+  color: #fff;
+  text-shadow: 0 1px 0 rgb(6 58 115 / 0.45);
+}
+html.clube-ativo .linha__cargo {
+  font-weight: 500;
+  color: var(--cp-neve);
+  text-shadow: 0 1px 2px rgb(6 58 115 / 0.5);
+}
+
+/* ---------------- contato ---------------- */
+html.clube-ativo .email__endereco {
+  font-size: clamp(1rem, 4.4vw, 2.5rem);
+  font-family: var(--fonte);
+  font-weight: 800;
+  letter-spacing: 0.01em;
+  line-height: 1.05;
+  color: #fff;
+  -webkit-text-stroke: 0.035em var(--cp-azul-escuro);
+  paint-order: stroke fill;
+  text-shadow: 0 3px 0 var(--cp-azul-escuro);
+  text-transform: lowercase;
+}
+html.clube-ativo .email__copiar {
+  min-height: 56px;
+  padding: 0 var(--s-5);
+  border: 3px solid var(--cp-contorno);
+  border-radius: 12px;
+  background: linear-gradient(180deg, #ffd84d, #ffb300);
+  box-shadow: 0 4px 0 rgb(6 58 115 / 0.5);
+  color: var(--cp-contorno);
+  font-family: var(--fonte-ui);
+  font-weight: 700;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transition: transform 120ms ease, filter 120ms ease;
+}
+html.clube-ativo .email__copiar:hover {
+  background: linear-gradient(180deg, #ffe27a, #ffda54);
+  transform: translateY(-2px);
+}
+html.clube-ativo .rede {
+  border: 3px solid var(--cp-contorno);
+  border-radius: 16px;
+  background: var(--cp-neve);
+  box-shadow: 0 5px 0 rgb(6 58 115 / 0.5);
+  color: var(--cp-tinta);
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+  transition: transform 140ms ease, background-color 140ms ease;
+}
+html.clube-ativo .rede:hover {
+  background: #fff;
+  border-color: var(--cp-contorno);
+  transform: translateY(-2px);
+}
+html.clube-ativo .rede__nome {
+  font-family: var(--fonte-ui);
+  font-weight: 700;
+  color: var(--cp-azul-escuro);
+}
+html.clube-ativo .rede__rotulo {
+  color: #3f5c7a;
+}
+html.clube-ativo .rede__seta {
+  color: var(--cp-azul);
+}
+
+/* ---------------- rodapé ---------------- */
+html.clube-ativo .rodape {
+  border-top: 3px dashed rgb(11 35 64 / 0.4);
+  padding-bottom: 96px;
+}
+html.clube-ativo section[id]:not(#inicio) {
+  scroll-margin-top: 128px;
+}
+html.clube-ativo .rodape .meta {
+  font-family: var(--fonte-ui);
+  color: var(--cp-neve);
+  text-shadow: 0 1px 0 rgb(6 58 115 / 0.45);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.clube-ativo .topo__cta,
+  html.clube-ativo .projeto .botao,
+  html.clube-ativo .email__copiar,
+  html.clube-ativo .rede {
+    transition: none;
+  }
+}
