@@ -11,7 +11,7 @@ export default {
     foto: '/foto.jpg',
     // Frase de abertura do hero. Curta, concreta.
     resumo:
-      'Construo sistemas web de ponta a ponta: APIs em Spring Boot e Laravel, interfaces em Angular, dados em PostgreSQL e deploy em Docker.',
+      'Desenvolvedor full stack com experiência em back-end, front-end e banco de dados, e uma boa base em IA, com foco em agentes e integrações via MCP.',
   },
 
   // Projetos: troque pelos seus. `imagem` aceita um caminho em /public
@@ -29,8 +29,9 @@ export default {
     },
     {
       titulo: 'OrcaBrains',
-      descricao: 'Modificação em cima do projeto open-source Orca, transformando em uma IDE Agêntica com controle de worktrees nos moldes das IDEs da Jetbrains',
-      tags: ['OpenSource', 'IA Orchestration', 'IDE'],
+      descricao:
+        'IDE agêntica baseada no Orca, projeto open source, com controle de worktrees no estilo das IDEs da JetBrains.',
+      tags: ['Open source', 'Orquestração de IA', 'IDE'],
       imagem: '/projetos/orcabrains.webp',
       ano: '2026',
       link: 'https://github.com/H1gor1/orcabrains',
@@ -40,7 +41,7 @@ export default {
       titulo: 'Limi',
       descricao:
         'Compartilhe o mesmo mouse, teclado e fone entre dois computadores conectados na mesma rede.',
-      tags: ['OpenSource', 'Rust'],
+      tags: ['Open source', 'Rust'],
       imagem: '/projetos/limi.webp',
       ano: '2026',
       link: 'https://limi.higorlino.dev/',
