@@ -20,6 +20,7 @@ export const CORES = [
 const ativo = ref(false)
 const cor = ref('azul')
 const entrando = ref(false) // tela de carregamento (entrada no "jogo")
+const saindo = ref(false)
 let timer = 0
 
 function guardar(chave, valor) {
@@ -55,18 +56,30 @@ function reduzirMovimento() {
 // Liga/desliga o modo Clube. Entrando, mostra a tela de carregando do jogo
 // por um instante; com movimento reduzido a troca é imediata.
 function alternar() {
+  if (entrando.value || saindo.value) return
   clearTimeout(timer)
+  if (reduzirMovimento()) {
+    ativo.value = !ativo.value
+    return
+  }
   if (ativo.value) {
-    ativo.value = false
-    entrando.value = false
+    saindo.value = true
     return
   }
   ativo.value = true
-  if (reduzirMovimento()) return
   entrando.value = true
   timer = setTimeout(() => {
     entrando.value = false
   }, 900)
+}
+
+// Troca o tema só depois de cobrir a tela por completo.
+function aoCobrirTela() {
+  if (!saindo.value) return
+  ativo.value = false
+  timer = setTimeout(() => {
+    saindo.value = false
+  }, 480)
 }
 
 function definirCor(nome) {
@@ -74,5 +87,5 @@ function definirCor(nome) {
 }
 
 export function useClube() {
-  return { ativo, cor, entrando, alternar, definirCor }
+  return { ativo, cor, entrando, saindo, aoCobrirTela, alternar, definirCor }
 }

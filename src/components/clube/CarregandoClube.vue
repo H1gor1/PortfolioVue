@@ -1,15 +1,18 @@
 <script setup>
-// Tela de "carregando" ao entrar no modo Clube: as setas reais do carregamento
-// do Club Penguin (loader_arrows) com o logo em Bumbastika.
 import { useClube } from '@/composables/useClube.js'
+import Pinguim from './Pinguim.vue'
 
-const { entrando } = useClube()
+const { entrando, saindo, cor, aoCobrirTela } = useClube()
 </script>
 
 <template>
-  <Transition name="carregando">
-    <div v-if="entrando" class="carregando" role="status" aria-live="polite">
-      <p class="carregando__logo" aria-hidden="true">Higor Lino</p>
+  <Transition name="carregando" @after-enter="aoCobrirTela">
+    <div v-if="saindo" class="carregando despedida" role="status">
+      <Pinguim :cor="cor" acao="acenar" :altura="144" />
+      <p class="carregando__texto">Até logo!</p>
+    </div>
+    <div v-else-if="entrando" class="carregando" role="status" aria-live="polite">
+      <img class="carregando__logo" src="../../../design/images/logo.png" alt="" width="737" height="278" />
       <img class="carregando__setas" src="/arte/carregando.gif" alt="" width="60" height="60" />
       <p class="carregando__texto">Carregando...</p>
     </div>
@@ -30,14 +33,9 @@ const { entrando } = useClube()
   text-align: center;
 }
 .carregando__logo {
-  font-family: var(--fonte-display, 'Bumbastika'), sans-serif;
-  font-size: clamp(2.4rem, 6vw, 4.6rem);
-  line-height: 0.95;
-  letter-spacing: 0.01em;
-  color: #ffc51f;
-  -webkit-text-stroke: 4px #0b2340;
-  paint-order: stroke fill;
-  text-shadow: 0 5px 0 rgb(11 35 64 / 0.55);
+  width: min(76vw, 100svh, 368px);
+  height: auto;
+  filter: drop-shadow(0 -3px 0 #0b2340) drop-shadow(0 4px 0 #0b2340) drop-shadow(0 5px 0 #032e6080);
 }
 .carregando__setas {
   width: 60px;
@@ -57,7 +55,10 @@ const { entrando } = useClube()
 .carregando-leave-to {
   opacity: 0;
 }
+.despedida.carregando-leave-active {
+  transition: opacity 440ms ease-in-out;
+}
 @media (prefers-reduced-motion: reduce) {
-  .carregando__texto { animation: none; }
+  .carregando { transition: none; }
 }
 </style>
